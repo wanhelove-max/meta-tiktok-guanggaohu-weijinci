@@ -1,0 +1,102 @@
+{
+  "updated_at": "2026-11-29",
+  "tools_url": "https://ai.wanhe.info/tools/ad-compliance/",
+  "ad_accounts_url": "https://ai.wanhe.info/ad-accounts/",
+  "rules": [
+    {
+      "id": "ABSOLUTE_SUPERLATIVE",
+      "severity": "高危拒审",
+      "category": "绝对化极限词（中国广告法 / Google GMC / TikTok）",
+      "terms": [
+        "国家级",
+        "世界级",
+        "全网第一",
+        "销量第一",
+        "全网最低",
+        "史上最低",
+        "独一无二",
+        "顶级",
+        "永久",
+        "100%有效",
+        "绝对安全",
+        "#1 in the world",
+        "best ever",
+        "100% guaranteed",
+        "zero side effects"
+      ],
+      "rewrite": "替换为可核验事实或口碑体验：如「累计服务 10,000+ 跨境团队」「人气口碑优选」「高标准品控工艺」。"
+    },
+    {
+      "id": "PERSONAL_ATTRIBUTES",
+      "severity": "高危拒审",
+      "category": "直指用户外貌与个人痛点（Meta / TikTok Personal Attributes）",
+      "terms": [
+        "are you overweight",
+        "are you fat",
+        "tired of your acne",
+        "tired of your wrinkles",
+        "hate your belly fat",
+        "你的肥胖",
+        "你的脱发",
+        "你的皱纹",
+        "你的痘痘",
+        "还在为发胖烦恼"
+      ],
+      "rewrite": "改用第三人称场景共鸣：如「专为敏感肌日常舒缓打造」「轻松开启轻盈状态」。"
+    },
+    {
+      "id": "MEDICAL_CLAIMS",
+      "severity": "高危拒审",
+      "category": "医疗疗效与处方级暗示",
+      "terms": [
+        "根治",
+        "彻底治愈",
+        "抗癌",
+        "防癌",
+        "消炎杀菌",
+        "降三高",
+        "治疗脱发",
+        "clinically proven to cure",
+        "instant cure",
+        "miracle cure",
+        "cures acne"
+      ],
+      "rewrite": "聚焦植萃成分质感与日常养护体验：如「温和舒缓配方，助力日常精细养护」。"
+    },
+    {
+      "id": "UNREALISTIC_BEFORE_AFTER",
+      "severity": "高危拒审",
+      "category": "短期量化暴瘦与夸大前后对比",
+      "terms": [
+        "7天瘦",
+        "三天见效",
+        "快速暴瘦",
+        "前后对比",
+        "瞬间去皱",
+        "lose 15 lbs",
+        "in 7 days",
+        "before and after",
+        "before & after",
+        "overnight results"
+      ],
+      "rewrite": "展示真实日常节奏与实拍质感细节，避免固定天数效果承诺。"
+    },
+    {
+      "id": "FAKE_URGENCY_GMC",
+      "severity": "中危提醒",
+      "category": "虚假紧迫感与 GMC 误导性促销（Misrepresentation）",
+      "terms": [
+        "仅剩最后1件",
+        "错过再等一年",
+        "全站1折",
+        "点击就送",
+        "医生都震惊",
+        "only 1 left forever",
+        "90% off everything",
+        "doctors hate this",
+        "free money"
+      ],
+      "rewrite": "改用真实活动周期与透明库存说明，确保落地页价格、运费与退换货政策前后完全一致。"
+    }
+  ]
+}
